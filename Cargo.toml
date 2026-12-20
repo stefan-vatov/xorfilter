@@ -1,0 +1,13 @@
+[package]
+name = "xorfilter"
+version = "0.1.0"
+edition = "2024"
+description = "Zero-dependency Rust Xor8 probabilistic set membership filter (Graf & Lemire, arXiv:1912.08258)"
+license = "MIT"
+repository = "https://github.com/stefan-vatov/xorfilter"
+homepage = "https://github.com/stefan-vatov/xorfilter"
+readme = "README.md"
+keywords = ["xor-filter", "bloom-filter", "probabilistic", "data-structures", "zero-dependency"]
+categories = ["algorithms", "data-structures"]
+
+[dependencies]
